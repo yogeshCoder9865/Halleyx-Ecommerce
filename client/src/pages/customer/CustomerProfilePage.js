@@ -1,7 +1,7 @@
 // client/src/pages/customer/CustomerProfilePage.js
 import React, { useState, useEffect } from 'react';
 import CustomerNav from '../../components/customer/CustomerNav';
-import { useAuth } from '../../context/AuthContext'; // Assuming useAuth provides a way to update user, or user state updates automatically
+import { useAuth } from '../../context/AuthContext';
 
 const CustomerProfilePage = () => {
     // Assuming useAuth provides a way to update the user object in context, e.g., updateUser
@@ -23,30 +23,61 @@ const CustomerProfilePage = () => {
     const [selectedFile, setSelectedFile] = useState(null);
     const [imagePreview, setImagePreview] = useState(null); // To display image before upload
 
+    // Define the base URL for images. This should ideally come from an environment variable
+    // like process.env.REACT_APP_API_BASE_URL. For demonstration, hardcoding to localhost.
+    const API_BASE_URL = 'http://localhost:5000'; // IMPORTANT: Adjust this to your backend URL
+
+    // Effect to fetch user data on component mount or if user data is missing/incomplete
+    // This ensures that on page reload, the latest user data (including imageUrl) is fetched.
     useEffect(() => {
-        if (user) {
-            setFirstName(user.firstName);
-            setLastName(user.lastName);
-            setEmail(user.email);
-            // Set initial image preview to current user's image
-            setImagePreview(user.imageUrl || null);
-            setLoading(false);
-        } else {
-            setLoading(false);
-            setError('User data not available. Please log in.');
-        }
-    }, [user]);
+        const fetchUserData = async () => {
+            // If user object is not available or incomplete (e.g., on a fresh page load before context populates)
+            if (!user || !user._id) {
+                setLoading(true);
+                try {
+                    // Assuming an endpoint to get the current user's profile
+                    // You might have a specific '/users/profile' or '/users/me' endpoint
+                    const res = await authAxios.get('/users/me'); 
+                    updateUser(res.data); // Update the user in AuthContext with fresh data from the server
+                    setFirstName(res.data.firstName);
+                    setLastName(res.data.lastName);
+                    setEmail(res.data.email);
+                    // Construct full image URL for preview
+                    setImagePreview(res.data.imageUrl ? `${API_BASE_URL}${res.data.imageUrl}` : null);
+                    setError('');
+                } catch (err) {
+                    console.error('Failed to fetch user data on load:', err);
+                    setError('Failed to load profile data. Please log in again.');
+                    // Optionally redirect to login if user data cannot be fetched
+                    // history.push('/login'); 
+                } finally {
+                    setLoading(false);
+                }
+            } else {
+                // User data is already available from context, populate fields
+                setFirstName(user.firstName);
+                setLastName(user.lastName);
+                setEmail(user.email);
+                // Construct full image URL from existing user data for preview
+                setImagePreview(user.imageUrl ? `${API_BASE_URL}${user.imageUrl}` : null);
+                setLoading(false);
+            }
+        };
+
+        fetchUserData();
+    }, [user, authAxios, updateUser, API_BASE_URL]); // Dependencies: user, authAxios, updateUser, API_BASE_URL
 
     // Handle file selection for image upload
     const handleFileChange = (e) => {
         const file = e.target.files[0];
         if (file) {
             setSelectedFile(file);
-            // Create a URL for image preview
+            // Create a temporary URL for immediate image preview in the browser
             setImagePreview(URL.createObjectURL(file));
         } else {
             setSelectedFile(null);
-            setImagePreview(user?.imageUrl || null); // Revert to current user image if no file selected
+            // Revert to current user's saved image if no new file is selected
+            setImagePreview(user?.imageUrl ? `${API_BASE_URL}${user.imageUrl}` : null);
         }
     };
 
@@ -75,10 +106,15 @@ const CustomerProfilePage = () => {
             setSuccessMessage('Profile updated successfully!');
             setIsEditing(false);
             setSelectedFile(null); // Clear selected file after successful upload
-            // Assuming the backend returns the updated user object, or you have a way to refresh it
-            if (updateUser) { // If updateUser function exists in AuthContext
-                updateUser(res.data); // Update the user in AuthContext
+
+            // IMPORTANT: Update the user in AuthContext with the *newly returned* user data from the server.
+            // This ensures the context has the latest imageUrl, which the useEffect above will then use.
+            if (updateUser) {
+                updateUser(res.data); 
             }
+            
+            // The imagePreview will automatically update via the useEffect that listens to 'user' changes.
+
             setTimeout(() => setSuccessMessage(''), 3000);
         } catch (err) {
             console.error('Profile update failed:', err.response?.data?.message || err.message);
@@ -143,9 +179,10 @@ const CustomerProfilePage = () => {
                         <h3 style={cardHeaderStyle}>Personal Information</h3>
                         {/* Display user's profile image or placeholder */}
                         <img
+                            // Use imagePreview state which holds the full URL
                             src={imagePreview || 'https://placehold.co/80x80/DAA520/FFFFFF/png?text=User'}
                             alt="Customer Profile"
-                            style={customerProfileImageStyle} // Renamed for clarity
+                            style={customerProfileImageStyle}
                         />
                     </div>
                     {!isEditing ? (
@@ -198,7 +235,18 @@ const CustomerProfilePage = () => {
                                 )}
                             </div>
                             <div style={formActionsStyle}>
-                                <button type="button" onClick={() => { setIsEditing(false); setSelectedFile(null); setImagePreview(user?.imageUrl || null); }} style={cancelButtonStyle}>Cancel</button>
+                                <button
+                                    type="button"
+                                    onClick={() => {
+                                        setIsEditing(false);
+                                        setSelectedFile(null);
+                                        // Revert image preview to the currently saved user image
+                                        setImagePreview(user?.imageUrl ? `${API_BASE_URL}${user.imageUrl}` : null);
+                                    }}
+                                    style={cancelButtonStyle}
+                                >
+                                    Cancel
+                                </button>
                                 <button type="submit" disabled={loading} style={saveButtonStyle}>
                                     {loading ? 'Saving...' : 'Save Changes'}
                                 </button>

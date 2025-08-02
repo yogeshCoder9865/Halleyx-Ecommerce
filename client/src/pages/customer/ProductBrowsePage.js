@@ -3,7 +3,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import { useAuth } from '../../context/AuthContext'; // Corrected import statement
 import CustomerNav from '../../components/customer/CustomerNav';
 import { useNavigate } from 'react-router-dom';
-
+const BACKEND_URL = 'http://localhost:5000';
 const ProductBrowsePage = () => {
     const { authAxios } = useAuth();
     const navigate = useNavigate();
@@ -28,8 +28,7 @@ const ProductBrowsePage = () => {
         'All', 'Laptops', 'PCs', 'Mobile Phones', 'Tablets', 'Smartwatches', 'Drones', 'Cameras',
         'Networking', 'Storage', 'Peripherals', 'Gadgets', 'Accessories', 'Circuit Boards', 'Smart Home'
     ];
-
-
+    
     useEffect(() => {
         const fetchProducts = async () => {
             setLoading(true);
@@ -264,12 +263,17 @@ const ProductBrowsePage = () => {
                                     key={product._id}
                                     style={{ ...productCardStyle, animationDelay: `${index * 0.05}s` }}
                                 >
-                                    <img
-                                        src={product.imageUrl || 'https://placehold.co/400x300/e0f2f7/3498db?text=Product'}
+                                   <img
+                                        src={
+                                            product.imageUrl?.startsWith('http')
+                                            ? product.imageUrl
+                                            : `${BACKEND_URL}${product.imageUrl}`
+                                        }
                                         alt={product.name}
                                         style={productImageStyle}
-                                        onClick={() => openProductModal(product)} // Open modal on image click
-                                    />
+                                        onClick={() => openProductModal(product)}
+                                        />
+                                        
                                     <div style={productCardContentStyle}>
                                         <h3 style={productNameStyle} onClick={() => openProductModal(product)}>{product.name}</h3>
                                         <p style={productPriceStyle}>${product.price.toFixed(2)}</p>
@@ -332,13 +336,17 @@ const ProductBrowsePage = () => {
                             <div style={modalProductDetailGridStyle}>
                                 {/* Image Gallery */}
                                 <div style={modalImageGalleryStyle}>
-                                    <img src={currentModalImage} alt={selectedProduct.name} style={modalMainImageStyle} />
+                                    <img
+                                        src={currentModalImage.startsWith('http') ? currentModalImage : `${BACKEND_URL}${currentModalImage}`}
+                                        alt={selectedProduct.name}
+                                        style={modalMainImageStyle}
+                                        />
                                     {(selectedProduct.additionalImages && selectedProduct.additionalImages.length > 0) || selectedProduct.imageUrl ? (
                                         <div style={modalThumbnailContainerStyle}>
                                             {/* Always show primary image as first thumbnail */}
                                             {selectedProduct.imageUrl && (
                                                 <img
-                                                    src={selectedProduct.imageUrl}
+                                                    src={selectedProduct.imageUrl.startsWith('http') ? selectedProduct.imageUrl : `${BACKEND_URL}${selectedProduct.imageUrl}`}
                                                     alt={`${selectedProduct.name} primary thumbnail`}
                                                     style={{
                                                         ...modalThumbnailImageStyle,
@@ -348,9 +356,9 @@ const ProductBrowsePage = () => {
                                                 />
                                             )}
                                             {selectedProduct.additionalImages && selectedProduct.additionalImages.map((img, idx) => (
-                                                <img
-                                                    key={idx}
-                                                    src={img}
+                                                 <img
+    key={idx}
+    src={img.startsWith('http') ? img : `${BACKEND_URL}${img}`}
                                                     alt={`${selectedProduct.name} thumbnail ${idx + 1}`}
                                                     style={{
                                                         ...modalThumbnailImageStyle,

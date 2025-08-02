@@ -4,6 +4,9 @@ import { useAuth } from '../../context/AuthContext';
 import { useNavigate, Link } from 'react-router-dom'; // Import Link
 import CustomerNav from '../../components/customer/CustomerNav'; // Ensure this path is correct
 
+
+
+const BACKEND_URL = 'http://localhost:5000'; 
 const CustomerDashboard = () => {
     const { user, logout, authAxios } = useAuth();
     const navigate = useNavigate();
@@ -11,12 +14,26 @@ const CustomerDashboard = () => {
     const [loadingOrders, setLoadingOrders] = useState(true);
     const [ordersError, setOrdersError] = useState('');
 
-    // Mock data for featured products (replace with actual API fetch if available)
+    const [selectedOrder, setSelectedOrder] = useState(null);
+const viewOrderDetails = (order) => setSelectedOrder(order);
+const closeOrderDetails = () => setSelectedOrder(null);
+
+const getStatusColor = (status) => {
+        switch (status) {
+            case 'Pending': return '#ffc107';
+            case 'Processing': return '#007bff';
+            case 'Shipped': return '#17a2b8';
+            case 'Delivered': return '#28a745';
+            case 'Cancelled': return '#dc3545';
+            default: return '#6c757d';
+        }
+    };
+    // Mock data for featured products (now with actual image URLs from Unsplash Source)
     const featuredProducts = [
         {
             id: 'prod1',
             name: 'Luxury Smartwatch',
-            imageUrl: 'https://placehold.co/150x150/4A148C/FFD700?text=Watch',
+            imageUrl: 'http://localhost:5000/uploads/14.jpeg', // Realistic smartwatch image
             price: 299.99,
             description: 'Unlock your potential. Limited Stock!',
             tag: 'New Arrival'
@@ -24,7 +41,7 @@ const CustomerDashboard = () => {
         {
             id: 'prod2',
             name: 'Premium Wireless Earbuds',
-            imageUrl: 'https://placehold.co/150x150/FFD700/4A148C?text=Earbuds',
+            imageUrl: 'http://localhost:5000/uploads/45.jpeg', // Realistic earbuds image
             price: 149.99,
             description: 'Experience pure sound. Don\'t miss out!',
             tag: 'Best Seller'
@@ -32,7 +49,7 @@ const CustomerDashboard = () => {
         {
             id: 'prod3',
             name: 'Ergonomic Office Chair',
-            imageUrl: 'https://placehold.co/150x150/2C3E50/FDFDFD?text=Chair',
+            imageUrl: 'http://localhost:5000/uploads/51.jpeg', // Realistic office chair image
             price: 450.00,
             description: 'Work in comfort. Exclusive Discount!',
             tag: 'Top Rated'
@@ -40,7 +57,7 @@ const CustomerDashboard = () => {
         {
             id: 'prod4',
             name: 'High-Performance Laptop',
-            imageUrl: 'https://placehold.co/150x150/17A2B8/FDFDFD?text=Laptop',
+             imageUrl: 'http://localhost:5000/uploads/1.jpg', // Realistic laptop image
             price: 1299.00,
             description: 'Power your ideas. Flash Sale!',
             tag: 'Hot Deal'
@@ -74,6 +91,12 @@ const CustomerDashboard = () => {
     const handleLogout = () => {
         logout();
         navigate('/login');
+    };
+
+    // Handler for product card click
+    const handleProductClick = (productId) => {
+        console.log(`Navigating to product details for ID: ${productId}`);
+        navigate(`/products/${productId}`);
     };
 
     if (!user) {
@@ -116,9 +139,17 @@ const CustomerDashboard = () => {
                 <h3 style={sectionHeaderStyle}>Featured Products</h3>
                 <div style={featuredProductsContainerStyle}>
                     {featuredProducts.map(product => (
-                        <div key={product.id} style={productCardStyle} onClick={() => navigate(`/products/${product.id}`)}>
+                        <div key={product.id} style={productCardStyle} onClick={() => handleProductClick(product.id)}>
                             <div style={productImageWrapperStyle}>
-                                <img src={product.imageUrl} alt={product.name} style={productImageStyle} />
+                                <img
+                                src={
+                                    product.imageUrl?.startsWith('http')
+                                    ? product.imageUrl
+                                    : `${BACKEND_URL}${product.imageUrl}`
+                                }
+                                alt={product.name}
+                                style={productImageStyle}
+                                />
                                 {product.tag && <span style={productTagStyle}>{product.tag}</span>}
                             </div>
                             <h4 style={productNameStyle}>{product.name}</h4>
@@ -164,12 +195,59 @@ const CustomerDashboard = () => {
                                             </span>
                                         </td>
                                         <td style={tableBodyCellStyle}>
-                                            <button onClick={() => navigate(`/my-orders/${order._id}`)} style={viewDetailsButtonStyle}>View</button>
+                                           <button onClick={() => viewOrderDetails(order)} style={viewDetailsButtonStyle}>View</button>
                                         </td>
                                     </tr>
                                 ))}
                             </tbody>
                         </table>
+
+                        {selectedOrder && (
+            <div style={modalOverlayStyle}>
+                <div style={modalContentStyle}>
+                    <h3 style={modalTitleStyle}>Order Details - {selectedOrder._id.substring(0, 8)}...</h3>
+                    
+                    <div style={modalInfoGridStyle}>
+    <p><strong>Status:</strong> <span style={{ color: getStatusColor(selectedOrder.status), fontWeight: 'bold' }}>{selectedOrder.status}</span></p>
+    <p><strong>Order Date:</strong> {new Date(selectedOrder.createdAt).toLocaleString()}</p>
+    <p><strong>Total Amount:</strong> <span style={{ fontWeight: 'bold', color: '#007bff' }}>${selectedOrder.totalAmount.toFixed(2)}</span></p>
+</div>
+
+<h4 style={modalSectionHeaderStyle}>Products:</h4>
+<div style={modalProductsListStyle}>
+    {selectedOrder.products?.map(item => (
+        <div key={item.product?._id || item._id} style={modalProductItemStyle}>
+            <img
+                src={item.product?.imageUrl || 'https://placehold.co/50x50/eeeeee/333333?text=Prod'}
+                alt={item.product?.name || 'Product Image'}
+                style={modalProductImageStyle}
+            />
+            <span style={modalProductNameStyle}>
+                {item.product?.name || 'Unknown Product'} x {item.quantity}
+            </span>
+            <span style={modalProductPriceStyle}>
+                ${(item.priceAtOrder || item.product?.price || 0).toFixed(2)}
+            </span>
+        </div>
+    ))}
+</div>
+
+<h4 style={modalSectionHeaderStyle}>Shipping Address:</h4>
+<div style={modalAddressStyle}>
+    <p>{selectedOrder.shippingAddress?.address1}</p>
+    {selectedOrder.shippingAddress?.address2 && <p>{selectedOrder.shippingAddress.address2}</p>}
+    <p>{selectedOrder.shippingAddress?.city}, {selectedOrder.shippingAddress?.state} {selectedOrder.shippingAddress?.zip}</p>
+    <p>{selectedOrder.shippingAddress?.country}</p>
+    {selectedOrder.shippingAddress?.phone && <p>Phone: {selectedOrder.shippingAddress.phone}</p>}
+</div>
+
+
+                    <div style={modalFooterStyle}>
+                        <button onClick={closeOrderDetails} style={closeModalButtonStyle}>Close</button>
+                    </div>
+                </div>
+            </div>
+        )}
                     </div>
                 )}
                 <button onClick={handleLogout} style={logoutButtonStyle}>Logout</button>
@@ -178,17 +256,7 @@ const CustomerDashboard = () => {
     );
 };
 
-// --- Helper for Status Colors ---
-const getStatusColor = (status) => {
-    switch (status) {
-        case 'Pending': return '#ffc107'; // Yellow/Orange
-        case 'Processing': return '#007bff'; // Blue
-        case 'Shipped': return '#17a2b8'; // Teal
-        case 'Delivered': return '#28a745'; // Green
-        case 'Cancelled': return '#dc3545'; // Red
-        default: return '#6c757d'; // Grey
-    }
-};
+
 
 // --- Define the sophisticated color palette ---
 const colors = {
@@ -585,6 +653,9 @@ const productCtaButtonStyle = {
     },
 };
 
+
+
+
 // Keyframes for animations (add these to your client/src/index.css or a global stylesheet)
 /*
 @keyframes fadeIn {
@@ -610,3 +681,112 @@ const productCtaButtonStyle = {
 */
 
 export default CustomerDashboard;
+
+const modalOverlayStyle = {
+    position: 'fixed',
+    top: 0,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    backgroundColor: 'rgba(0, 0, 0, 0.6)',
+    display: 'flex',
+    justifyContent: 'center',
+    alignItems: 'center',
+    zIndex: 1000,
+};
+
+const modalContentStyle = {
+    backgroundColor: 'white',
+    padding: '35px',
+    borderRadius: '15px',
+    boxShadow: '0 8px 30px rgba(0,0,0,0.3)',
+    width: '90%',
+    maxWidth: '750px',
+    maxHeight: '90vh',
+    overflowY: 'auto',
+};
+
+const modalTitleStyle = {
+    fontSize: '2em',
+    color: '#2c3e50',
+    marginBottom: '25px',
+    fontWeight: '700',
+    borderBottom: '2px solid #e0f2f7',
+    paddingBottom: '10px',
+};
+
+const modalInfoGridStyle = {
+    display: 'grid',
+    gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
+    gap: '15px',
+    marginBottom: '25px',
+    paddingBottom: '15px',
+    borderBottom: '1px dashed #eee',
+};
+
+const modalSectionHeaderStyle = {
+    fontSize: '1.4em',
+    color: '#34495e',
+    marginTop: '25px',
+    marginBottom: '15px',
+    fontWeight: '600',
+};
+
+const modalProductsListStyle = {
+    maxHeight: '200px',
+    overflowY: 'auto',
+    paddingRight: '10px',
+    marginBottom: '25px',
+    borderBottom: '1px dashed #eee',
+    paddingBottom: '15px',
+};
+
+const modalProductItemStyle = {
+    display: 'flex',
+    alignItems: 'center',
+    marginBottom: '10px',
+};
+
+const modalProductImageStyle = {
+    width: '60px',
+    height: '60px',
+    objectFit: 'cover',
+    borderRadius: '8px',
+    marginRight: '15px',
+    border: '1px solid #eee',
+};
+
+const modalProductNameStyle = {
+    flexGrow: 1,
+    fontSize: '1em',
+    color: '#333',
+};
+
+const modalProductPriceStyle = {
+    fontWeight: 'bold',
+    color: '#007bff',
+    fontSize: '1em',
+};
+
+const modalAddressStyle = {
+    lineHeight: '1.6',
+    color: '#555',
+    marginBottom: '25px',
+};
+
+const modalFooterStyle = {
+    display: 'flex',
+    justifyContent: 'flex-end',
+    marginTop: '30px',
+};
+
+const closeModalButtonStyle = {
+    padding: '12px 25px',
+    backgroundColor: '#6c757d',
+    color: 'white',
+    border: 'none',
+    borderRadius: '8px',
+    cursor: 'pointer',
+    fontSize: '1.1em',
+    fontWeight: 'bold',
+};

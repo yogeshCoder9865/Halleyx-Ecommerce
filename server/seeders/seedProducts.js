@@ -39,13 +39,12 @@ const generateRandomReviews = (count) => {
 
 // Sample product data matching your ProductSchema
 const sampleProducts = [
-    // --- Laptops ---
     {
         name: 'Gaming Laptop Pro 15',
         description: 'Unleash ultimate gaming performance with Intel Core i9, RTX 4080, and 32GB RAM. 15.6" QHD 240Hz display.',
         price: 1899.99,
         stockQuantity: 25,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Gaming+Laptop',
+        imageUrl: 'http://localhost:5000/uploads/1.jpg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=Laptop+Side',
             'https://placehold.co/400x300/a8dadc/1d3557?text=Laptop+Keyboard',
@@ -61,7 +60,7 @@ const sampleProducts = [
         description: 'Feather-light and powerful, perfect for on-the-go productivity. Intel Evo certified, 16GB RAM, 512GB SSD.',
         price: 1199.00,
         stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=UltraBook',
+        imageUrl: 'http://localhost:5000/uploads/2.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f1faee/457b9d?text=UltraBook+Slim',
             'https://placehold.co/400x300/f1faee/457b9d?text=UltraBook+Open'
@@ -76,7 +75,7 @@ const sampleProducts = [
         description: 'Reliable performance for daily tasks and online learning. AMD Ryzen 3, 8GB RAM, 256GB SSD.',
         price: 499.99,
         stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Budget+Laptop',
+        imageUrl: 'http://localhost:5000/uploads/3.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 30) + 5,
@@ -88,7 +87,7 @@ const sampleProducts = [
         description: 'Versatile laptop that transforms into a tablet. Ideal for creative professionals and students.',
         price: 899.00,
         stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/457b9d/f1faee?text=Convertible+Laptop',
+        imageUrl: 'http://localhost:5000/uploads/4.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/457b9d/f1faee?text=Tablet+Mode',
             'https://placehold.co/400x300/457b9d/f1faee?text=Tent+Mode'
@@ -98,14 +97,12 @@ const sampleProducts = [
         reviews: generateRandomReviews(2),
         offers: ['Includes Stylus Pen']
     },
-
-    // --- Desktops / PCs ---
     {
         name: 'High-End Gaming PC',
         description: 'Custom-built powerhouse for extreme gaming and content creation. Liquid-cooled, RGB case.',
         price: 2499.00,
         stockQuantity: 15,
-        imageUrl: 'https://placehold.co/400x300/1d3557/a8dadc?text=Gaming+PC',
+        imageUrl: 'http://localhost:5000/uploads/5.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/1d3557/a8dadc?text=PC+Interior',
             'https://placehold.co/400x300/1d3557/a8dadc?text=PC+RGB'
@@ -120,7 +117,7 @@ const sampleProducts = [
         description: 'Compact and energy-efficient mini PC, perfect for home office or media center. Intel NUC equivalent.',
         price: 399.00,
         stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/457b9d/f1faee?text=Mini+PC',
+        imageUrl: 'http://localhost:5000/uploads/6.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 35) + 7,
@@ -132,7 +129,7 @@ const sampleProducts = [
         description: 'Sleek 24-inch Full HD touchscreen desktop with integrated speakers and webcam. Perfect for families.',
         price: 799.00,
         stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=AIO+Desktop',
+        imageUrl: 'http://localhost:5000/uploads/7.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=AIO+Side',
             'https://placehold.co/400x300/a8dadc/1d3557?text=AIO+Rear'
@@ -142,14 +139,12 @@ const sampleProducts = [
         reviews: generateRandomReviews(2),
         offers: ['Wireless Keyboard & Mouse Included']
     },
-
-    // --- Mobile Phones ---
     {
         name: 'Flagship Smartphone X',
         description: 'Capture stunning photos with a 108MP camera, powered by the latest A17 Bionic chip. 5G ready.',
         price: 999.00,
         stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/f1faee/e63946?text=Smartphone+X',
+        imageUrl: 'http://localhost:5000/uploads/8.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f1faee/e63946?text=Phone+Back',
             'https://placehold.co/400x300/f1faee/e63946?text=Phone+Camera'
@@ -164,21 +159,19 @@ const sampleProducts = [
         description: 'Great features at an affordable price. Long-lasting battery, vibrant display, and dual cameras.',
         price: 349.00,
         stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Android+Phone',
+        imageUrl: 'http://localhost:5000/uploads/9.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 70) + 20,
         reviews: generateRandomReviews(3),
         offers: ['Limited Stock']
     },
-
-    // --- Tablets ---
     {
         name: 'Pro Tablet 11-inch',
         description: 'Powerful tablet for creativity and productivity. Liquid Retina display, M2 chip, Apple Pencil support.',
         price: 799.00,
         stockQuantity: 35,
-        imageUrl: 'https://placehold.co/400x300/457b9d/f1faee?text=Pro+Tablet',
+        imageUrl: 'http://localhost:5000/uploads/10.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/457b9d/f1faee?text=Tablet+Side',
             'https://placehold.co/400x300/457b9d/f1faee?text=Tablet+Pen'
@@ -193,21 +186,19 @@ const sampleProducts = [
         description: 'Affordable tablet for entertainment and casual use. Great for kids and media consumption.',
         price: 199.00,
         stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Android+Tablet',
+        imageUrl: 'http://localhost:5000/uploads/11.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 55) + 12,
         reviews: generateRandomReviews(1),
         offers: ['Bundle with Kids Case']
     },
-
-    // --- Smartwatches / Wearables ---
     {
         name: 'Smartwatch Series 8',
         description: 'Advanced health features, always-on display, and cellular connectivity. Track your fitness and stay connected.',
         price: 399.00,
         stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Smartwatch',
+        imageUrl: 'http://localhost:5000/uploads/12.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=Watch+Face',
             'https://placehold.co/400x300/a8dadc/1d3557?text=Watch+Side'
@@ -222,21 +213,19 @@ const sampleProducts = [
         description: 'Monitor heart rate, steps, sleep, and more with this sleek fitness band. Long battery life.',
         price: 79.99,
         stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Fitness+Tracker',
+        imageUrl: 'http://localhost:5000/uploads/13.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 90) + 20,
         reviews: generateRandomReviews(2),
         offers: ['Water Resistant']
     },
-
-    // --- Drones ---
     {
         name: 'Drone Pro 3',
         description: 'Professional 4K drone with 3-axis gimbal, 30-minute flight time, and obstacle avoidance.',
         price: 1299.00,
         stockQuantity: 10,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Drone+Pro',
+        imageUrl: 'http://localhost:5000/uploads/14.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/e63946/f1faee?text=Drone+Flying',
             'https://placehold.co/400x300/e63946/f1faee?text=Drone+Folded'
@@ -246,14 +235,12 @@ const sampleProducts = [
         reviews: generateRandomReviews(1),
         offers: ['Free Extra Battery']
     },
-
-    // --- Cameras ---
     {
         name: 'Mirrorless Camera Z50',
         description: 'Compact and powerful mirrorless camera with 24MP sensor and 4K video. Perfect for enthusiasts.',
         price: 899.00,
         stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Mirrorless+Camera',
+        imageUrl: 'http://localhost:5000/uploads/15.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=Camera+Lens',
             'https://placehold.co/400x300/a8dadc/1d3557?text=Camera+Back'
@@ -268,21 +255,19 @@ const sampleProducts = [
         description: 'Rugged and waterproof 4K action camera for all your adventures. HyperSmooth stabilization.',
         price: 299.00,
         stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Action+Camera',
+        imageUrl: 'http://localhost:5000/uploads/16.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 40) + 8,
         reviews: generateRandomReviews(1),
         offers: ['Free Mounting Kit']
     },
-
-    // --- Networking ---
     {
         name: 'Wi-Fi 6 Mesh System',
         description: 'Whole-home coverage with blazing-fast Wi-Fi 6 speeds. Eliminate dead zones and enjoy seamless streaming.',
         price: 249.00,
         stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Mesh+WiFi',
+        imageUrl: 'http://localhost:5000/uploads/17.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/e63946/f1faee?text=Mesh+Router',
             'https://placehold.co/400x300/e63946/f1faee?text=Mesh+Node'
@@ -297,21 +282,19 @@ const sampleProducts = [
         description: 'Expand your wired network with this unmanaged 8-port Gigabit Ethernet switch. Plug and play.',
         price: 49.99,
         stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Ethernet+Switch',
+        imageUrl: 'http://localhost:5000/uploads/18.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 60) + 10,
         reviews: generateRandomReviews(1),
         offers: ['Fanless Design']
     },
-
-    // --- Storage ---
     {
         name: 'Internal SSD 2TB NVMe',
         description: 'Blazing-fast NVMe SSD for your PC or laptop. Dramatically improve load times and system responsiveness.',
         price: 179.00,
         stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/457b9d/f1faee?text=NVMe+SSD',
+        imageUrl: 'http://localhost:5000/uploads/19.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 50) + 15,
@@ -323,7 +306,7 @@ const sampleProducts = [
         description: 'Your personal cloud storage solution. Centralize your data, stream media, and backup devices.',
         price: 299.00,
         stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=NAS+Drive',
+        imageUrl: 'http://localhost:5000/uploads/20.jpg',
         additionalImages: [
             'https://placehold.co/400x300/e63946/f1faee?text=NAS+Rear',
             'https://placehold.co/400x300/e63946/f1faee?text=NAS+Disks'
@@ -333,14 +316,12 @@ const sampleProducts = [
         reviews: generateRandomReviews(1),
         offers: ['Diskless Enclosure']
     },
-
-    // --- Peripherals ---
     {
         name: 'Ergonomic Vertical Mouse',
         description: 'Designed to reduce wrist strain, promoting a natural handshake position for comfortable long-term use.',
         price: 45.00,
         stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f0f2f5/2c3e50?text=Vertical+Mouse',
+        imageUrl: 'http://localhost:5000/uploads/21.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f0f2f5/2c3e50?text=Mouse+Hand',
             'https://placehold.co/400x300/f0f2f5/2c3e50?text=Mouse+Angle'
@@ -355,7 +336,7 @@ const sampleProducts = [
         description: 'Large surface, optimized for gaming sensors, with anti-slip rubber base for ultimate control.',
         price: 19.99,
         stockQuantity: 250,
-        imageUrl: 'https://placehold.co/400x300/e9ecef/495057?text=Mouse+Pad',
+        imageUrl: 'http://localhost:5000/uploads/22.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 100) + 20,
@@ -367,7 +348,7 @@ const sampleProducts = [
         description: 'Studio-quality condenser microphone for streaming, podcasting, and recording. Plug and play.',
         price: 79.00,
         stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/cce5ff/007bff?text=USB+Mic',
+        imageUrl: 'http://localhost:5000/uploads/23.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/cce5ff/007bff?text=Mic+Stand',
             'https://placehold.co/400x300/cce5ff/007bff?text=Mic+PopFilter'
@@ -382,7 +363,7 @@ const sampleProducts = [
         description: 'Immersive 32-inch 144Hz curved monitor for an unparalleled gaming experience. QHD resolution.',
         price: 499.00,
         stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/ffeeba/ffc107?text=Curved+Monitor',
+        imageUrl: 'http://localhost:5000/uploads/24.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/ffeeba/ffc107?text=Monitor+Back',
             'https://placehold.co/400x300/ffeeba/ffc107?text=Monitor+Setup'
@@ -397,7 +378,7 @@ const sampleProducts = [
         description: 'Split design and cushioned palm rest for maximum typing comfort and reduced strain.',
         price: 69.99,
         stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/d4edda/28a745?text=Ergo+Keyboard',
+        imageUrl: 'http://localhost:5000/uploads/25.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 50) + 10,
@@ -409,7 +390,7 @@ const sampleProducts = [
         description: 'Pocket-sized projector for movies, presentations, and gaming on the go. Built-in speaker.',
         price: 189.00,
         stockQuantity: 45,
-        imageUrl: 'https://placehold.co/400x300/f8d7da/dc3545?text=Mini+Projector',
+        imageUrl: 'http://localhost:5000/uploads/26.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f8d7da/dc3545?text=Projector+Side',
             'https://placehold.co/400x300/f8d7da/dc3545?text=Projector+Screen'
@@ -419,14 +400,12 @@ const sampleProducts = [
         reviews: generateRandomReviews(1),
         offers: ['HDMI & USB Input']
     },
-
-    // --- Mobile & Laptop Gadgets / Accessories ---
     {
         name: 'Fast Wireless Charging Stand',
         description: 'Charge your smartphone vertically or horizontally with this fast wireless charging stand.',
         price: 34.99,
         stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/e9ecef/1a202c?text=Charging+Stand',
+        imageUrl: 'http://localhost:5000/uploads/27.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 80) + 20,
@@ -438,7 +417,7 @@ const sampleProducts = [
         description: 'Connect your USB-C laptop or phone to an HDMI display with 4K@60Hz support.',
         price: 18.50,
         stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/ced4da/666666?text=USB-C+HDMI',
+        imageUrl: 'http://localhost:5000/uploads/28.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 120) + 30,
@@ -450,7 +429,7 @@ const sampleProducts = [
         description: 'High-capacity power bank with dual USB-A and USB-C ports for fast charging multiple devices.',
         price: 45.00,
         stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/f8f9fa/333333?text=Power+Bank',
+        imageUrl: 'http://localhost:5000/uploads/29.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f8f9fa/333333?text=Power+Bank+Ports',
             'https://placehold.co/400x300/f8f9fa/333333?text=Power+Bank+Size'
@@ -465,7 +444,7 @@ const sampleProducts = [
         description: 'Compatible with most laptop brands, includes multiple tips and surge protection.',
         price: 39.99,
         stockQuantity: 75,
-        imageUrl: 'https://placehold.co/400x300/d1ecf1/17a2b8?text=Laptop+Charger',
+        imageUrl: 'http://localhost:5000/uploads/30.png',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 60) + 10,
@@ -477,7 +456,7 @@ const sampleProducts = [
         description: 'Capture smooth, cinematic footage with your smartphone. 3-axis stabilization and intelligent tracking.',
         price: 99.00,
         stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/fcf8e3/856404?text=Phone+Gimbal',
+        imageUrl: 'http://localhost:5000/uploads/31.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/fcf8e3/856404?text=Gimbal+Folded',
             'https://placehold.co/400x300/fcf8e3/856404?text=Gimbal+Action'
@@ -492,7 +471,7 @@ const sampleProducts = [
         description: 'Securely hold your smartphone on your car dashboard or vent with strong magnets.',
         price: 14.99,
         stockQuantity: 300,
-        imageUrl: 'https://placehold.co/400x300/dae0e5/0056b3?text=Car+Phone+Mount',
+        imageUrl: 'http://localhost:5000/uploads/32.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 200) + 50,
@@ -504,7 +483,7 @@ const sampleProducts = [
         description: 'Protect your sensitive data from prying eyes with this easy-to-install privacy filter.',
         price: 49.00,
         stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/f0f2f5/2c3e50?text=Privacy+Filter',
+        imageUrl: 'http://localhost:5000/uploads/33.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 30) + 5,
@@ -516,21 +495,19 @@ const sampleProducts = [
         description: 'Precise and responsive stylus for drawing, writing, and navigating on touchscreens.',
         price: 29.00,
         stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/e9ecef/495057?text=Stylus+Pen',
+        imageUrl: 'http://localhost:5000/uploads/34.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 70) + 15,
         reviews: generateRandomReviews(2),
         offers: ['Palm Rejection']
     },
-
-    // --- Components / Circuit Boards (Simplified for seeding) ---
     {
         name: 'Arduino Uno R3 Board',
         description: 'Popular open-source microcontroller board for electronics projects and learning.',
         price: 22.99,
         stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/d4edda/28a745?text=Arduino+Uno',
+        imageUrl: 'http://localhost:5000/uploads/35.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/d4edda/28a745?text=Arduino+Top',
             'https://placehold.co/400x300/d4edda/28a745?text=Arduino+Ports'
@@ -545,7 +522,7 @@ const sampleProducts = [
         description: 'Versatile single-board computer for DIY projects, home automation, and learning to code.',
         price: 55.00,
         stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/ffeeba/ffc107?text=Raspberry+Pi',
+        imageUrl: 'http://localhost:5000/uploads/36.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/ffeeba/ffc107?text=Pi+Ports',
             'https://placehold.co/400x300/ffeeba/ffc107?text=Pi+Mounted'
@@ -560,7 +537,7 @@ const sampleProducts = [
         description: 'Wi-Fi and Bluetooth enabled development board for IoT projects and embedded systems.',
         price: 9.99,
         stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f8d7da/dc3545?text=ESP32+Board',
+        imageUrl: 'http://localhost:5000/uploads/37.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 100) + 25,
@@ -572,7 +549,7 @@ const sampleProducts = [
         description: 'Solderless breadboard for prototyping electronic circuits. Ideal for beginners and hobbyists.',
         price: 5.00,
         stockQuantity: 500,
-        imageUrl: 'https://placehold.co/400x300/cce5ff/007bff?text=Breadboard',
+        imageUrl: 'http://localhost:5000/uploads/38.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 150) + 40,
@@ -584,21 +561,19 @@ const sampleProducts = [
         description: 'Male-to-male, male-to-female, and female-to-female jumper wires for breadboards and prototyping.',
         price: 11.50,
         stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/e2e3e5/6c757d?text=Jumper+Wires',
+        imageUrl: 'http://localhost:5000/uploads/39.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 100) + 20,
         reviews: generateRandomReviews(2),
         offers: ['Various Colors']
     },
-
-    // --- Miscellaneous Tech ---
     {
         name: 'Smart Plug Mini',
         description: 'Control your appliances from anywhere with this Wi-Fi smart plug. Schedule on/off times.',
         price: 19.99,
         stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/d1ecf1/17a2b8?text=Smart+Plug',
+        imageUrl: 'http://localhost:5000/uploads/40.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 110) + 30,
@@ -610,7 +585,7 @@ const sampleProducts = [
         description: 'Intelligent robot vacuum with powerful suction, smart navigation, and app control.',
         price: 299.00,
         stockQuantity: 25,
-        imageUrl: 'https://placehold.co/400x300/fcf8e3/856404?text=Robot+Vacuum',
+        imageUrl: 'http://localhost:5000/uploads/41.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/fcf8e3/856404?text=Vacuum+Bottom',
             'https://placehold.co/400x300/fcf8e3/856404?text=Vacuum+Dock'
@@ -625,7 +600,7 @@ const sampleProducts = [
         description: 'Ultra-fast and compact external SSD for reliable data storage and transfer on the go.',
         price: 79.99,
         stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f8f9fa/333333?text=Portable+SSD',
+        imageUrl: 'http://localhost:5000/uploads/42.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 90) + 20,
@@ -637,7 +612,7 @@ const sampleProducts = [
         description: 'Immersive 7.1 surround sound gaming headset with noise-cancelling microphone for clear communication.',
         price: 65.00,
         stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Gaming+Headset',
+        imageUrl: 'http://localhost:5000/uploads/43.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=Headset+Mic',
             'https://placehold.co/400x300/a8dadc/1d3557?text=Headset+Side'
@@ -652,7 +627,7 @@ const sampleProducts = [
         description: 'Premium true wireless earbuds with active noise cancellation, transparency mode, and rich audio.',
         price: 159.00,
         stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f1faee/e63946?text=Wireless+Earbuds',
+        imageUrl: 'http://localhost:5000/uploads/44.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f1faee/e63946?text=Earbuds+Case',
             'https://placehold.co/400x300/f1faee/e63946?text=Earbuds+InEar'
@@ -667,7 +642,7 @@ const sampleProducts = [
         description: 'Full HD indoor security camera with motion detection, night vision, and two-way audio.',
         price: 59.99,
         stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/457b9d/f1faee?text=Security+Camera',
+        imageUrl: 'http://localhost:5000/uploads/45.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 70) + 15,
@@ -679,7 +654,7 @@ const sampleProducts = [
         description: 'Print instant photos from your smartphone. ZINK Zero Ink technology for vibrant, smudge-proof prints.',
         price: 119.00,
         stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Photo+Printer',
+        imageUrl: 'http://localhost:5000/uploads/46.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/e63946/f1faee?text=Printer+Side',
             'https://placehold.co/400x300/e63946/f1faee?text=Printer+Print'
@@ -694,7 +669,7 @@ const sampleProducts = [
         description: 'Large drawing area with pressure-sensitive stylus. Ideal for digital art, graphic design, and online teaching.',
         price: 89.00,
         stockQuantity: 55,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Drawing+Tablet',
+        imageUrl: 'http://localhost:5000/uploads/47.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 45) + 10,
@@ -706,7 +681,7 @@ const sampleProducts = [
         description: 'See, hear, and speak to visitors from anywhere. Full HD video, motion alerts, and night vision.',
         price: 149.00,
         stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Doorbell',
+        imageUrl: 'http://localhost:5000/uploads/48.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/f1faee/457b9d?text=Doorbell+Installed',
             'https://placehold.co/400x300/f1faee/457b9d?text=Doorbell+App'
@@ -721,7 +696,7 @@ const sampleProducts = [
         description: 'All-in-one hub with HDMI, Ethernet, USB 3.0, SD/TF card readers, and 100W PD charging.',
         price: 59.99,
         stockQuantity: 110,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Hub+Pro',
+        imageUrl: 'http://localhost:5000/uploads/49.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 80) + 20,
@@ -733,7 +708,7 @@ const sampleProducts = [
         description: 'High-back ergonomic gaming chair with lumbar support, adjustable armrests, and recline function.',
         price: 199.00,
         stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Gaming+Chair',
+        imageUrl: 'http://localhost:5000/uploads/50.jpeg',
         additionalImages: [
             'https://placehold.co/400x300/a8dadc/1d3557?text=Chair+Recline',
             'https://placehold.co/400x300/a8dadc/1d3557?text=Chair+Side'
@@ -748,7 +723,7 @@ const sampleProducts = [
         description: 'Flexible RGB LED light strip with app control and music sync. Perfect for ambient lighting.',
         price: 35.00,
         stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Light+Strip',
+        imageUrl: 'http://localhost:5000/uploads/51.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 60) + 10,
@@ -757,176 +732,185 @@ const sampleProducts = [
     },
     {
         name: 'Portable Monitor 15.6"',
-        description: 'Lightweight Full HD portable monitor with USB-C and HDMI. Extend your laptop screen anywhere.',
-        price: 179.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Portable+Monitor',
+        description: 'Extend your workspace with this lightweight 15.6" Full HD portable monitor. Powered by USB-C.',
+        price: 179.99,
+        stockQuantity: 50,
+        imageUrl: 'http://localhost:5000/uploads/52.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/e63946/f1faee?text=Monitor+Setup',
-            'https://placehold.co/400x300/e63946/f1faee?text=Monitor+Slim'
+            'https://placehold.co/400x300/d4edda/28a745?text=Monitor+Side',
+            'https://placehold.co/400x300/d4edda/28a745?text=Monitor+Setup'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
+        numReviews: Math.floor(Math.random() * 35) + 8,
+        reviews: generateRandomReviews(2),
         offers: ['Includes Smart Cover']
     },
-    {
+     {
         name: 'Gaming Desk Large',
-        description: 'Spacious gaming desk with carbon fiber texture, cup holder, and headphone hook. Z-shaped legs for stability.',
-        price: 149.00,
-        stockQuantity: 15,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Gaming+Desk',
-        additionalImages: [],
+        description: 'Spacious and sturdy gaming desk with cable management system and built-in cup holder. Carbon fiber texture surface.',
+        price: 249.99,
+        stockQuantity: 40,
+        imageUrl: 'http://localhost:5000/uploads/53.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Desk+Setup',
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Desk+Cable+Management'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 10) + 2,
-        reviews: generateRandomReviews(1),
-        offers: ['Easy Assembly']
+        numReviews: Math.floor(Math.random() * 30) + 10,
+        reviews: generateRandomReviews(2),
+        offers: ['Free Shipping', 'Easy Assembly']
     },
     {
         name: 'Smart Scale Body Composition',
-        description: 'Track weight, BMI, body fat, muscle mass, and more. Syncs with health apps via Bluetooth.',
+        description: 'Track weight, BMI, body fat, muscle mass, and more with this smart scale. Syncs with your smartphone via Bluetooth.',
         price: 39.99,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Scale',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Multiple User Profiles']
-    },
-    {
-        name: 'External Hard Drive 4TB',
-        description: 'Reliable high-capacity external hard drive for backups and extra storage. USB 3.0 connectivity.',
-        price: 99.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=External+HDD',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Plug & Play']
-    },
-    {
-        name: 'USB Condenser Microphone Kit',
-        description: 'Complete microphone kit for podcasting, streaming, and voiceovers. Includes pop filter and shock mount.',
-        price: 110.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Mic+Kit',
-        additionalImages: [
-            'https://placehold.co/400x300/a8dadc/1d3557?text=Mic+Boom+Arm',
-            'https://placehold.co/400x300/a8dadc/1d3557?text=Mic+Setup'
-        ],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 20) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Studio Quality Sound']
-    },
-    {
-        name: 'Smart Light Bulbs 4-Pack',
-        description: 'Control brightness and color with your smartphone or voice. Energy-efficient and easy to install.',
-        price: 49.99,
         stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Bulbs+Pack',
+        imageUrl: 'http://localhost:5000/uploads/54.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 80) + 20,
         reviews: generateRandomReviews(3),
-        offers: ['Compatible with Alexa/Google Home']
+        offers: ['Family-Friendly Profiles']
+    },
+    {
+        name: 'External Hard Drive 4TB',
+        description: 'High-capacity 4TB external hard drive for reliable backup and storage of photos, videos, and documents. USB 3.0 compatible.',
+        price: 109.00,
+        stockQuantity: 75,
+        imageUrl: 'http://localhost:5000/uploads/55.jpeg',
+        additionalImages: [],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 60) + 15,
+        reviews: generateRandomReviews(2),
+        offers: ['Includes USB 3.0 Cable']
+    },
+    {
+        name: 'USB Condenser Microphone Kit',
+        description: 'Complete kit for podcasting, streaming, and voiceovers. Includes microphone, shock mount, pop filter, and desktop stand.',
+        price: 79.99,
+        stockQuantity: 50,
+        imageUrl: 'http://localhost:5000/uploads/56.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/cce5ff/007bff?text=Mic+Setup',
+            'https://placehold.co/400x300/cce5ff/007bff?text=Mic+Parts'
+        ],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 40) + 10,
+        reviews: generateRandomReviews(3),
+        offers: ['Easy Plug & Play']
+    },
+    {
+        name: 'Smart Light Bulbs 4-Pack',
+        description: 'Control your lighting with your voice or smartphone. Dimmable, color-changing bulbs with scheduling features.',
+        price: 49.99,
+        stockQuantity: 200,
+        imageUrl: 'http://localhost:5000/uploads/57.jpeg',
+        additionalImages: [],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 120) + 40,
+        reviews: generateRandomReviews(4),
+        offers: ['Works with Alexa & Google Assistant']
     },
     {
         name: 'Wireless Charging Desk Mat',
-        description: 'Large desk mat with integrated wireless charging pad for your smartphone or earbuds.',
-        price: 45.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Charging+Desk+Mat',
-        additionalImages: [],
+        description: 'Large desk mat with an integrated 15W wireless charging pad. Provides a smooth surface for your mouse and keyboard.',
+        price: 59.99,
+        stockQuantity: 65,
+        imageUrl: 'http://localhost:5000/uploads/58.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/f0f2f5/2c3e50?text=Mat+Charging',
+            'https://placehold.co/400x300/f0f2f5/2c3e50?text=Mat+Layout'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 40) + 8,
+        numReviews: Math.floor(Math.random() * 35) + 8,
         reviews: generateRandomReviews(2),
-        offers: ['Non-Slip Base']
+        offers: ['Multi-Purpose Design']
     },
     {
         name: 'USB-C to Lightning Cable (MFi)',
-        description: 'Durable braided cable for fast charging and syncing Apple devices. MFi certified.',
+        description: 'Durable, MFi-certified USB-C to Lightning cable for fast charging and syncing Apple devices.',
         price: 19.99,
         stockQuantity: 250,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+Lightning',
+        imageUrl: 'http://localhost:5000/uploads/59.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 150) + 40,
+        numReviews: Math.floor(Math.random() * 150) + 50,
         reviews: generateRandomReviews(5),
-        offers: ['Fast Charge Compatible']
+        offers: ['Braided Nylon Exterior']
     },
     {
         name: 'Smart Thermostat Wi-Fi',
-        description: 'Save energy and control your home climate from anywhere with this smart thermostat.',
+        description: 'Save energy and money with a smart thermostat that learns your habits and can be controlled remotely.',
         price: 129.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Thermostat',
+        stockQuantity: 30,
+        imageUrl: 'http://localhost:5000/uploads/60.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/f1faee/457b9d?text=Thermostat+Display',
-            'https://placehold.co/400x300/f1faee/457b9d?text=Thermostat+Installed'
+            'https://placehold.co/400x300/d4edda/28a745?text=Thermostat+App',
+            'https://placehold.co/400x300/d4edda/28a745?text=Thermostat+Wall'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 25) + 5,
+        numReviews: Math.floor(Math.random() * 20) + 5,
         reviews: generateRandomReviews(1),
-        offers: ['Energy Saving Reports']
+        offers: ['Professional Installation Available']
     },
     {
         name: 'Portable Monitor 13.3" 4K',
-        description: 'Ultra-slim 4K portable monitor, perfect for professionals needing extra screen real estate.',
+        description: 'Ultra-high-resolution 13.3" 4K portable monitor for stunning visuals on the go. USB-C and mini-HDMI connectivity.',
         price: 299.00,
         stockQuantity: 25,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Portable+4K+Monitor',
+        imageUrl: 'http://localhost:5000/uploads/61.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 15) + 3,
         reviews: generateRandomReviews(1),
-        offers: ['VESA Mountable']
+        offers: ['Built-in Speakers']
     },
     {
         name: 'Gaming Headphone Stand with RGB',
-        description: 'Display your gaming headset in style with this RGB illuminated stand with USB hub.',
+        description: 'Display your gaming headset in style with this stand featuring customizable RGB lighting and a stable base.',
         price: 29.99,
-        stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Headphone+Stand+RGB',
+        stockQuantity: 85,
+        imageUrl: 'http://localhost:5000/uploads/62.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
+        numReviews: Math.floor(Math.random() * 50) + 12,
         reviews: generateRandomReviews(2),
-        offers: ['Built-in USB Ports']
+        offers: ['Multiple Lighting Modes']
     },
     {
         name: 'USB-C to Ethernet Adapter',
-        description: 'Add a reliable wired Ethernet connection to your USB-C laptop or tablet.',
-        price: 15.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Ethernet',
+        description: 'Connect your USB-C device to a wired Gigabit Ethernet network for a stable and fast internet connection.',
+        price: 17.99,
+        stockQuantity: 150,
+        imageUrl: 'http://localhost:5000/uploads/63.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 90) + 20,
         reviews: generateRandomReviews(3),
-        offers: ['Gigabit Speed']
+        offers: ['LED Status Indicator']
     },
     {
         name: 'Smart Sprinkler Controller',
-        description: 'Automate your lawn watering based on weather forecasts. Save water and money.',
-        price: 179.00,
-        stockQuantity: 15,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smart+Sprinkler',
+        description: 'Manage your garden watering system from your phone. Create schedules, monitor water usage, and save water.',
+        price: 119.00,
+        stockQuantity: 20,
+        imageUrl: 'http://localhost:5000/uploads/64.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 10) + 2,
         reviews: generateRandomReviews(1),
-        offers: ['Weather Intelligence']
+        offers: ['Weather-Based Watering']
     },
     {
         name: 'Portable Bluetooth Keyboard',
-        description: 'Compact and lightweight keyboard for tablets and smartphones. Multi-device pairing.',
-        price: 39.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Bluetooth+Keyboard',
-        additionalImages: [],
+        description: 'Slim and lightweight keyboard that connects wirelessly to your smartphone, tablet, or laptop.',
+        price: 35.00,
+        stockQuantity: 110,
+        imageUrl: 'http://localhost:5000/uploads/65.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/e63946/f1faee?text=Keyboard+Phone',
+            'https://placehold.co/400x300/e63946/f1faee?text=Keyboard+Tablet'
+        ],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 70) + 15,
         reviews: generateRandomReviews(2),
@@ -934,1173 +918,467 @@ const sampleProducts = [
     },
     {
         name: 'USB 3.0 Hub 4-Port',
-        description: 'Expand your USB ports with this compact 4-port USB 3.0 hub. Fast data transfer.',
-        price: 12.00,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB+Hub',
+        description: 'Expand your connectivity with this compact 4-port USB 3.0 hub. Data transfer speeds up to 5Gbps.',
+        price: 14.99,
+        stockQuantity: 180,
+        imageUrl: 'http://localhost:5000/uploads/66.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 100) + 25,
         reviews: generateRandomReviews(3),
-        offers: ['Backward Compatible']
+        offers: ['Powered or Unpowered Use']
     },
     {
         name: 'Smart Lock Keyless Entry',
-        description: 'Secure your home with a smart lock. Keyless entry via keypad, smartphone, or voice.',
+        description: 'Secure your home with a smart lock. Keyless entry, remote access, and guest code management via an app.',
         price: 199.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smart+Lock',
+        stockQuantity: 25,
+        imageUrl: 'http://localhost:5000/uploads/67.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/e63946/f1faee?text=Lock+Installed',
-            'https://placehold.co/400x300/e63946/f1faee?text=Lock+Keypad'
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Lock+Installed',
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Lock+App'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 15) + 3,
+        numReviews: Math.floor(Math.random() * 20) + 5,
         reviews: generateRandomReviews(1),
-        offers: ['Easy DIY Installation']
+        offers: ['Works with Wi-Fi']
     },
     {
         name: 'Gaming Monitor 24" 144Hz',
-        description: 'Fast 144Hz refresh rate and 1ms response time for competitive gaming. Full HD resolution.',
-        price: 189.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Gaming+Monitor+24',
-        additionalImages: [],
+        description: 'Fast and responsive 24-inch Full HD gaming monitor with a 144Hz refresh rate and 1ms response time.',
+        price: 219.00,
+        stockQuantity: 50,
+        imageUrl: 'http://localhost:5000/uploads/68.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/ffeeba/ffc107?text=Monitor+Side',
+            'https://placehold.co/400x300/ffeeba/ffc107?text=Monitor+Back'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
+        numReviews: Math.floor(Math.random() * 40) + 10,
         reviews: generateRandomReviews(2),
-        offers: ['FreeSync Compatible']
+        offers: ['Adjustable Stand']
     },
     {
         name: 'Laptop Cooling Pad 17"',
-        description: 'Keep your gaming laptop cool with powerful fans and ergonomic design. Fits up to 17-inch laptops.',
-        price: 30.00,
+        description: 'Keep your laptop cool during intense use with this cooling pad featuring multiple adjustable fans and RGB lighting.',
+        price: 34.99,
         stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Cooling+Pad',
+        imageUrl: 'http://localhost:5000/uploads/69.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(3),
-        offers: ['Adjustable Height']
+        numReviews: Math.floor(Math.random() * 50) + 15,
+        reviews: generateRandomReviews(2),
+        offers: ['Fits up to 17-inch Laptops']
     },
     {
         name: 'USB-C to DisplayPort Cable 4K',
-        description: 'Connect your USB-C device to a DisplayPort monitor or TV for 4K video output.',
-        price: 21.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+DP',
+        description: 'Connect your USB-C device to a DisplayPort monitor for a crystal-clear 4K@60Hz video experience.',
+        price: 22.50,
+        stockQuantity: 120,
+        imageUrl: 'http://localhost:5000/uploads/70.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(2),
-        offers: ['Braided Nylon']
+        numReviews: Math.floor(Math.random() * 70) + 18,
+        reviews: generateRandomReviews(3),
+        offers: ['Plug & Play']
     },
     {
         name: 'Smart Air Purifier HEPA',
-        description: 'Clean your indoor air with a smart HEPA air purifier. App control and air quality monitoring.',
+        description: 'Improve your air quality with a smart air purifier featuring a HEPA filter, app control, and air quality monitoring.',
         price: 159.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Air+Purifier',
+        stockQuantity: 35,
+        imageUrl: 'http://localhost:5000/uploads/71.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/a8dadc/1d3557?text=Purifier+Filter',
-            'https://placehold.co/400x300/a8dadc/1d3557?text=Purifier+App'
+            'https://placehold.co/400x300/457b9d/f1faee?text=Purifier+Filter',
+            'https://placehold.co/400x300/457b9d/f1faee?text=Purifier+App'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 15) + 3,
+        numReviews: Math.floor(Math.random() * 25) + 6,
         reviews: generateRandomReviews(1),
-        offers: ['Quiet Operation']
+        offers: ['Automatic Mode']
     },
     {
         name: 'Portable Photo Studio Box',
-        description: 'Mini photo studio with LED lights for professional product photography. Foldable design.',
+        description: 'Create professional-quality photos of small products with this portable light box. Includes LED lighting and different backdrops.',
         price: 49.00,
         stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Photo+Studio+Box',
+        imageUrl: 'http://localhost:5000/uploads/72.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Multiple Backgrounds']
+        reviews: generateRandomReviews(2),
+        offers: ['Foldable Design']
     },
     {
         name: 'Smart LED Strip Lights 5M',
-        description: '5-meter RGB LED strip lights with remote and app control. Perfect for room decor.',
-        price: 25.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=LED+Strip',
+        description: '5-meter smart LED light strip for decorating rooms, TVs, and more. Customize colors and effects via an app.',
+        price: 29.99,
+        stockQuantity: 150,
+        imageUrl: 'http://localhost:5000/uploads/73.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 20,
+        numReviews: Math.floor(Math.random() * 100) + 25,
         reviews: generateRandomReviews(3),
         offers: ['Music Sync Mode']
     },
     {
         name: 'Universal Tablet Stand',
-        description: 'Adjustable aluminum stand for tablets and smartphones. Perfect for hands-free viewing.',
-        price: 18.00,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Tablet+Stand',
+        description: 'Adjustable stand for tablets, e-readers, and phones. Perfect for hands-free viewing, reading, and video calls.',
+        price: 15.99,
+        stockQuantity: 200,
+        imageUrl: 'http://localhost:5000/uploads/74.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(2),
-        offers: ['Foldable Design']
+        numReviews: Math.floor(Math.random() * 120) + 30,
+        reviews: generateRandomReviews(4),
+        offers: ['Foldable for Portability']
     },
     {
         name: 'USB-C to USB-A Adapter (2-pack)',
-        description: 'Convert your USB-C port to a USB-A port. Ideal for connecting older peripherals.',
+        description: 'Convert your USB-C port to a USB-A port. Perfect for connecting older devices and peripherals to modern laptops.',
         price: 9.99,
         stockQuantity: 300,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Adapter',
+        imageUrl: 'http://localhost:5000/uploads/75.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 150) + 40,
-        reviews: generateRandomReviews(4),
-        offers: ['Compact Size']
+        numReviews: Math.floor(Math.random() * 150) + 50,
+        reviews: generateRandomReviews(5),
+        offers: ['Aluminum Housing']
     },
     {
         name: 'Smart Home Hub Zigbee/Z-Wave',
-        description: 'Central hub for all your smart home devices. Compatible with Zigbee and Z-Wave protocols.',
-        price: 89.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smart+Hub',
+        description: 'Central hub to connect and control all your smart home devices from one app. Supports Zigbee and Z-Wave protocols.',
+        price: 79.99,
+        stockQuantity: 20,
+        imageUrl: 'http://localhost:5000/uploads/76.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 20) + 5,
+        numReviews: Math.floor(Math.random() * 15) + 3,
         reviews: generateRandomReviews(1),
-        offers: ['Local Control Option']
+        offers: ['Local Control']
     },
     {
         name: 'Gaming Mouse Wired RGB',
-        description: 'High-precision wired gaming mouse with customizable RGB lighting and programmable buttons.',
+        description: 'Ergonomic wired gaming mouse with a high-precision sensor, customizable RGB lighting, and programmable buttons.',
         price: 39.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Wired+Gaming+Mouse',
-        additionalImages: [],
+        stockQuantity: 80,
+        imageUrl: 'http://localhost:5000/uploads/77.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/1d3557/a8dadc?text=Mouse+RGB',
+            'https://placehold.co/400x300/1d3557/a8dadc?text=Mouse+Side'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
+        numReviews: Math.floor(Math.random() * 60) + 15,
         reviews: generateRandomReviews(2),
-        offers: ['Adjustable Weight System']
+        offers: ['Adjustable DPI']
     },
     {
         name: 'Portable SSD 1TB USB 3.2',
-        description: 'Ultra-fast and compact external SSD for reliable data storage and transfer on the go.',
-        price: 129.99,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Portable+SSD+1TB',
+        description: 'Fast and reliable 1TB portable SSD for your data storage needs. Perfect for quick file transfers on the go.',
+        price: 99.00,
+        stockQuantity: 70,
+        imageUrl: 'http://localhost:5000/uploads/78.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Hardware Encryption']
+        numReviews: Math.floor(Math.random() * 50) + 12,
+        reviews: generateRandomReviews(2),
+        offers: ['Shock Resistant']
     },
     {
         name: 'Bluetooth Speaker Waterproof',
-        description: 'Rugged and waterproof Bluetooth speaker with powerful sound and long battery life. Perfect for outdoors.',
-        price: 69.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Waterproof+Speaker',
-        additionalImages: [],
+        description: 'Take your music anywhere with this rugged, waterproof Bluetooth speaker. Long-lasting battery and clear sound.',
+        price: 49.99,
+        stockQuantity: 110,
+        imageUrl: 'http://localhost:5000/uploads/79.jpg',
+        additionalImages: [
+            'https://placehold.co/400x300/e63946/f1faee?text=Speaker+Water',
+            'https://placehold.co/400x300/e63946/f1faee?text=Speaker+Side'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
+        numReviews: Math.floor(Math.random() * 90) + 20,
         reviews: generateRandomReviews(3),
-        offers: ['Built-in Carabiner']
+        offers: ['Built-in Mic']
     },
     {
         name: 'Smartwatch Sport Edition',
-        description: 'GPS-enabled smartwatch for sports and fitness tracking. Heart rate, blood oxygen, and sleep monitoring.',
-        price: 249.00,
-        stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Sport+Smartwatch',
-        additionalImages: [],
+        description: 'Fitness-focused smartwatch with GPS, heart rate monitoring, and long battery life. Perfect for workouts and daily tracking.',
+        price: 129.00,
+        stockQuantity: 60,
+        imageUrl: 'http://localhost:5000/uploads/80.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Watch+Workout',
+            'https://placehold.co/400x300/a8dadc/1d3557?text=Watch+Face'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 15,
+        numReviews: Math.floor(Math.random() * 70) + 15,
         reviews: generateRandomReviews(2),
         offers: ['Multiple Sport Modes']
     },
     {
         name: 'USB-C Docking Station Dual Monitor',
-        description: 'Expand your laptop\'s capabilities with dual 4K monitor support, multiple USB ports, and Ethernet.',
-        price: 119.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Dock',
+        description: 'Expand your laptop’s capabilities with this docking station. Supports dual monitors, USB ports, and Ethernet.',
+        price: 149.00,
+        stockQuantity: 30,
+        imageUrl: 'http://localhost:5000/uploads/81.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/f1faee/457b9d?text=Dock+Ports',
-            'https://placehold.co/400x300/f1faee/457b9d?text=Dock+Setup'
+            'https://placehold.co/400x300/457b9d/f1faee?text=Dock+Setup',
+            'https://placehold.co/400x300/457b9d/f1faee?text=Dock+Ports'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
+        numReviews: Math.floor(Math.random() * 25) + 5,
         reviews: generateRandomReviews(1),
-        offers: ['100W Power Delivery']
+        offers: ['Power Delivery']
     },
     {
         name: 'Wireless Gaming Headset',
-        description: 'Lag-free wireless gaming headset with comfortable earcups and clear microphone. Long battery life.',
+        description: 'Lag-free wireless gaming headset with 7.1 surround sound, comfortable ear cups, and a noise-cancelling microphone.',
         price: 99.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Wireless+Gaming+Headset',
-        additionalImages: [],
+        stockQuantity: 55,
+        imageUrl: 'http://localhost:5000/uploads/82.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/fcf8e3/856404?text=Headset+Side',
+            'https://placehold.co/400x300/fcf8e3/856404?text=Headset+Mic'
+        ],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 50) + 10,
         reviews: generateRandomReviews(2),
-        offers: ['Cross-Platform Compatible']
+        offers: ['Multi-Platform Compatibility']
     },
     {
         name: 'Portable Mini Projector',
-        description: 'Compact and lightweight projector for on-the-go entertainment. Supports Full HD input.',
-        price: 89.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Mini+Projector+Portable',
+        description: 'A pocket-sized projector perfect for presentations, movies, and gaming on the go. Built-in battery and speaker.',
+        price: 159.00,
+        stockQuantity: 45,
+        imageUrl: 'http://localhost:5000/uploads/83.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 40) + 8,
+        numReviews: Math.floor(Math.random() * 30) + 5,
         reviews: generateRandomReviews(1),
         offers: ['HDMI & USB Input']
     },
     {
         name: 'Smart Home Security System',
-        description: 'Comprehensive smart home security system with motion sensors, door/window sensors, and siren.',
-        price: 349.00,
-        stockQuantity: 10,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Security+System',
+        description: 'Comprehensive DIY home security system with motion sensors, door/window sensors, and a central hub.',
+        price: 249.00,
+        stockQuantity: 20,
+        imageUrl: 'http://localhost:5000/uploads/84.jpeg',
         additionalImages: [
-            'https://placehold.co/400x300/f1faee/457b9d?text=System+Sensors',
-            'https://placehold.co/400x300/f1faee/457b9d?text=System+Hub'
+            'https://placehold.co/400x300/d4edda/28a745?text=System+Hub',
+            'https://placehold.co/400x300/d4edda/28a745?text=System+Sensor'
         ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 10) + 2,
+        numReviews: Math.floor(Math.random() * 15) + 3,
         reviews: generateRandomReviews(1),
-        offers: ['Professional Monitoring Available']
+        offers: ['No Monthly Fees']
     },
     {
         name: 'Gaming Keyboard Compact 60%',
-        description: 'Ultra-compact 60% mechanical gaming keyboard with hot-swappable switches and RGB.',
-        price: 79.00,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=60Percent+Keyboard',
+        description: 'A compact 60% mechanical gaming keyboard with customizable RGB backlighting and durable keycaps. Saves desk space.',
+        price: 89.00,
+        stockQuantity: 70,
+        imageUrl: 'http://localhost:5000/uploads/85.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
+        numReviews: Math.floor(Math.random() * 40) + 8,
         reviews: generateRandomReviews(2),
-        offers: ['Detachable USB-C Cable']
+        offers: ['Hot-Swappable Switches']
     },
     {
         name: 'USB-C to SD Card Reader',
-        description: 'Fast data transfer from SD and MicroSD cards to your USB-C device. Plug and play.',
-        price: 10.00,
-        stockQuantity: 250,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=SD+Card+Reader',
+        description: 'Easily transfer photos and videos from your camera to your USB-C enabled laptop or tablet. Supports UHS-I speeds.',
+        price: 12.99,
+        stockQuantity: 150,
+        imageUrl: 'http://localhost:5000/uploads/86.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 25,
+        numReviews: Math.floor(Math.random() * 90) + 20,
         reviews: generateRandomReviews(3),
         offers: ['Compact Design']
     },
     {
         name: 'Smart Home Motion Sensor',
-        description: 'Detect motion and trigger smart home routines. Battery-powered and easy to install.',
+        description: 'Trigger automations and receive alerts when motion is detected. Easy to install and integrates with smart home hubs.',
         price: 25.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Motion+Sensor',
+        stockQuantity: 120,
+        imageUrl: 'http://localhost:5000/uploads/87.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
+        numReviews: Math.floor(Math.random() * 60) + 15,
         reviews: generateRandomReviews(2),
-        offers: ['Wireless Connectivity']
+        offers: ['Long Battery Life']
     },
     {
         name: 'VR Headset Stand',
-        description: 'Display and store your VR headset and controllers neatly. Stable and stylish design.',
-        price: 29.00,
-        stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=VR+Stand',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Weighted Base']
-    },
-    {
-        name: 'Gaming Mouse Wireless Lightweight',
-        description: 'Ultra-lightweight wireless gaming mouse with high-precision sensor and long battery life.',
-        price: 59.99,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Lightweight+Mouse',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Honeycomb Shell Design']
-    },
-    {
-        name: 'Portable SSD 2TB USB 3.2',
-        description: 'Massive 2TB portable SSD for all your games, videos, and large files. Blazing fast speeds.',
-        price: 199.00,
-        stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Portable+SSD+2TB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Rugged Design']
-    },
-    {
-        name: 'Smart Display with Voice Assistant',
-        description: 'Control your smart home, make video calls, and stream content on this smart display.',
-        price: 129.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smart+Display',
-        additionalImages: [
-            'https://placehold.co/400x300/e63946/f1faee?text=Display+VideoCall',
-            'https://placehold.co/400x300/e63946/f1faee?text=Display+Home'
-        ],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 25) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Built-in Camera']
-    },
-    {
-        name: 'USB-C to HDMI/USB/PD Hub',
-        description: 'Compact USB-C hub with HDMI, USB 3.0, and Power Delivery passthrough for laptops.',
-        price: 35.00,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+Mini+Hub',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Portable Design']
-    },
-    {
-        name: 'Gaming Headset Stand with USB Hub',
-        description: 'Organize your desk with this headset stand featuring a built-in 3-port USB hub.',
-        price: 24.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Headset+Stand+USB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Non-Slip Base']
-    },
-    {
-        name: 'Smart Home Door/Window Sensor',
-        description: 'Monitor entries and exits with this compact wireless sensor. Integrates with smart home systems.',
-        price: 19.00,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Door+Sensor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 25,
-        reviews: generateRandomReviews(3),
-        offers: ['Easy Peel-and-Stick Install']
-    },
-    {
-        name: 'Portable Hard Drive 1TB',
-        description: 'Reliable 1TB portable hard drive for extra storage on the go. USB 3.0 compatible.',
-        price: 59.99,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Portable+HDD+1TB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 30,
-        reviews: generateRandomReviews(4),
-        offers: ['Compact & Durable']
-    },
-    {
-        name: 'Smart Power Strip Wi-Fi',
-        description: 'Control 4 outlets and 2 USB ports individually from your phone or voice assistant.',
-        price: 39.00,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Power+Strip',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Surge Protection']
-    },
-    {
-        name: 'Gaming Headset Stand RGB with Wireless Charging',
-        description: 'Premium headset stand with dynamic RGB lighting and integrated wireless charging for your phone.',
-        price: 49.99,
-        stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=RGB+Charging+Stand',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Fast Wireless Charging']
-    },
-    {
-        name: 'USB-C to Dual HDMI Adapter',
-        description: 'Connect two HDMI monitors to your USB-C laptop for extended desktop display. Supports 4K.',
-        price: 45.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+Dual+HDMI',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 40) + 8,
-        reviews: generateRandomReviews(2),
-        offers: ['Plug & Play']
-    },
-    {
-        name: 'Smart Home Water Leak Sensor',
-        description: 'Receive instant alerts on your phone if a water leak is detected. Protect your home from damage.',
-        price: 29.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Water+Leak+Sensor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Battery Operated']
-    },
-    {
-        name: 'Portable Bluetooth Speaker Mini',
-        description: 'Ultra-compact Bluetooth speaker with surprisingly powerful sound. Perfect for travel.',
+        description: 'Keep your VR headset and controllers organized and displayed with this sleek and stable stand.',
         price: 29.99,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Mini+Bluetooth+Speaker',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 120) + 30,
-        reviews: generateRandomReviews(4),
-        offers: ['Clip-on Design']
-    },
-    {
-        name: 'USB-C to VGA Adapter',
-        description: 'Connect your USB-C laptop to an older VGA monitor or projector.',
-        price: 15.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+VGA',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Compact & Portable']
-    },
-    {
-        name: 'Smart Home Temperature Sensor',
-        description: 'Monitor room temperature and humidity with this wireless smart sensor.',
-        price: 22.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Temp+Sensor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(2),
-        offers: ['App Notifications']
-    },
-    {
-        name: 'Gaming Mouse Bungee',
-        description: 'Cable management solution for wired gaming mice. Prevents tangles and drag.',
-        price: 12.99,
-        stockQuantity: 250,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Mouse+Bungee',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(3),
-        offers: ['Stable Design']
-    },
-    {
-        name: 'Portable Monitor Stand',
-        description: 'Adjustable and foldable stand for portable monitors, tablets, and laptops.',
-        price: 28.00,
-        stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Portable+Monitor+Stand',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Aluminum Alloy']
-    },
-    {
-        name: 'USB-C to Ethernet + PD Adapter',
-        description: 'Connect to wired internet and charge your laptop simultaneously via a single USB-C port.',
-        price: 29.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Ethernet+PD',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Gigabit Ethernet']
-    },
-    {
-        name: 'Smart Home Smoke Detector',
-        description: 'Connected smoke detector that sends alerts to your phone. Integrates with smart home systems.',
-        price: 59.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smoke+Detector',
+        stockQuantity: 50,
+        imageUrl: 'http://localhost:5000/uploads/88.jpg',
         additionalImages: [],
         averageRating: generateRandomRating(),
         numReviews: Math.floor(Math.random() * 20) + 5,
         reviews: generateRandomReviews(1),
-        offers: ['Long Battery Life']
+        offers: ['Non-Slip Base']
     },
     {
-        name: 'Gaming Headset Wired RGB',
-        description: 'High-fidelity wired gaming headset with powerful drivers and customizable RGB lighting.',
-        price: 49.99,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Wired+RGB+Headset',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Comfortable Ear Cushions']
-    },
-    {
-        name: 'USB-C to 3.5mm Audio Adapter',
-        description: 'Connect your traditional headphones to USB-C devices without a headphone jack.',
-        price: 9.00,
-        stockQuantity: 300,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Audio',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 150) + 40,
-        reviews: generateRandomReviews(5),
-        offers: ['High-Fidelity Audio']
-    },
-    {
-        name: 'Smart Home Carbon Monoxide Detector',
-        description: 'Protect your family from CO poisoning with this smart detector. App alerts and loud siren.',
+        name: 'Gaming Mouse Wireless Lightweight',
+        description: 'Feather-light wireless gaming mouse with a high-speed sensor, long battery life, and comfortable ergonomic shape.',
         price: 69.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=CO+Detector',
-        additionalImages: [],
+        stockQuantity: 65,
+        imageUrl: 'http://localhost:5000/uploads/89.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/f8f9fa/333333?text=Mouse+Side',
+            'https://placehold.co/400x300/f8f9fa/333333?text=Mouse+RGB'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 25) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Self-Test Function']
-    },
-    {
-        name: 'Laptop Backpack 15.6"',
-        description: 'Stylish and durable laptop backpack with multiple compartments and padded laptop sleeve.',
-        price: 49.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Laptop+Backpack',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
+        numReviews: Math.floor(Math.random() * 45) + 10,
         reviews: generateRandomReviews(2),
-        offers: ['Water-Resistant Material']
+        offers: ['Includes USB-C Charging Cable']
     },
     {
-        name: 'Gaming Mousepad RGB Large',
-        description: 'Extra-large RGB illuminated gaming mousepad for full desk coverage and dynamic lighting effects.',
-        price: 35.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=RGB+Mousepad',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Multiple Lighting Modes']
-    },
-    {
-        name: 'USB-C to Ethernet Adapter Gigabit',
-        description: 'High-speed Gigabit Ethernet adapter for USB-C devices. Essential for stable wired connections.',
-        price: 20.00,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Gigabit+Ethernet',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(4),
-        offers: ['Compact & Portable']
-    },
-    {
-        name: 'Smart Home Camera Outdoor 1080p',
-        description: 'Weatherproof outdoor security camera with Full HD video, night vision, and motion detection.',
-        price: 89.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Outdoor+Camera',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Two-Way Audio']
-    },
-    {
-        name: 'Portable Bluetooth Speaker with LED Lights',
-        description: 'Party speaker with dynamic LED light show and powerful bass. Perfect for gatherings.',
-        price: 79.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=LED+Bluetooth+Speaker',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Long Battery Life']
-    },
-    {
-        name: 'USB-C to Dual DisplayPort Adapter',
-        description: 'Connect two DisplayPort monitors to your USB-C laptop for a multi-display setup. Supports 4K.',
-        price: 55.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Dual+DP',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['Plug & Play']
-    },
-    {
-        name: 'Smart Home Carbon Monoxide & Smoke Alarm',
-        description: 'Dual-sensor smart alarm for both smoke and carbon monoxide detection. App alerts and voice notifications.',
-        price: 99.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Combo+Alarm',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 15) + 3,
-        reviews: generateRandomReviews(1),
-        offers: ['Battery Backup']
-    },
-    {
-        name: 'Laptop Sleeve 13"',
-        description: 'Protective and stylish laptop sleeve for 13-inch laptops. Water-resistant and shock-absorbent.',
-        price: 22.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Laptop+Sleeve',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Multiple Colors']
-    },
-    {
-        name: 'Gaming Headphone Stand with RGB & USB Hub',
-        description: 'Ultimate desk accessory: RGB lighting, 3-port USB hub, and a secure stand for your gaming headset.',
-        price: 39.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=RGB+USB+Headset+Stand',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(2),
-        offers: ['Dynamic Lighting Effects']
-    },
-    {
-        name: 'USB-C to SD/MicroSD Card Reader',
-        description: 'Compact and fast card reader for both SD and MicroSD cards via USB-C.',
-        price: 14.99,
-        stockQuantity: 250,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+Card+Reader',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(4),
-        offers: ['Plug & Play']
-    },
-    {
-        name: 'Smart Home Siren Alarm',
-        description: 'Loud siren alarm for your smart home security system. Customizable sound and volume.',
-        price: 35.00,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Smart+Siren',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Easy Pairing']
-    },
-    {
-        name: 'Portable Hard Drive 2TB',
-        description: 'Spacious 2TB portable hard drive for extensive backups and media storage. USB 3.0.',
-        price: 79.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Portable+HDD+2TB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Slim Design']
-    },
-    {
-        name: 'Smart Power Outlet Outdoor',
-        description: 'Weatherproof smart outlet for outdoor lights and appliances. Control via app or voice.',
-        price: 45.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Outdoor+Smart+Outlet',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 40) + 8,
-        reviews: generateRandomReviews(2),
-        offers: ['Two Outlets']
-    },
-    {
-        name: 'Gaming Headset Wired with Volume Control',
-        description: 'Comfortable wired gaming headset with clear audio and convenient inline volume control.',
-        price: 39.99,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Wired+Headset+Volume',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 90) + 25,
-        reviews: generateRandomReviews(3),
-        offers: ['Universal Compatibility']
-    },
-    {
-        name: 'USB-C to HDMI + USB + SD Card Hub',
-        description: 'Versatile USB-C hub with HDMI, USB 3.0, and SD/MicroSD card slots.',
-        price: 32.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Multi+Hub',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 100) + 30,
-        reviews: generateRandomReviews(4),
-        offers: ['Compact & Lightweight']
-    },
-    {
-        name: 'Smart Home Water Valve Controller',
-        description: 'Automatically shut off your main water supply in case of a leak. Remote control via app.',
-        price: 199.00,
-        stockQuantity: 15,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Water+Valve+Controller',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 10) + 2,
-        reviews: generateRandomReviews(1),
-        offers: ['Easy Installation']
-    },
-    {
-        name: 'Portable Bluetooth Speaker with FM Radio',
-        description: 'Enjoy music and FM radio on the go with this portable Bluetooth speaker. Long battery life.',
-        price: 39.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Bluetooth+Speaker+FM',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(2),
-        offers: ['Built-in Microphone']
-    },
-    {
-        name: 'USB-C to Ethernet Adapter + 3 USB Ports',
-        description: 'Get a wired internet connection and expand your USB ports with this versatile USB-C adapter.',
-        price: 28.00,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Ethernet+USB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(3),
-        offers: ['Plug & Play']
-    },
-    {
-        name: 'Smart Home Garage Door Opener',
-        description: 'Control and monitor your garage door from anywhere with your smartphone. Secure and convenient.',
-        price: 79.00,
+        name: 'Portable SSD 2TB USB 3.2',
+        description: 'Massive 2TB of fast, portable storage. Ideal for creative professionals and gamers on the move.',
+        price: 169.00,
         stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Garage+Door+Opener',
+        imageUrl: 'http://localhost:5000/uploads/90.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 40) + 8,
+        numReviews: Math.floor(Math.random() * 35) + 8,
         reviews: generateRandomReviews(2),
-        offers: ['Easy Installation']
+        offers: ['Compact & Durable']
     },
     {
-        name: 'Gaming Mouse Wired with Side Buttons',
-        description: 'Ergonomic wired gaming mouse with multiple programmable side buttons for MMO/MOBA games.',
-        price: 49.99,
-        stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=MMO+Mouse',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(2),
-        offers: ['Customizable DPI']
-    },
-    {
-        name: 'Portable SSD 4TB USB 3.2',
-        description: 'Massive 4TB portable SSD for professionals and heavy users. Ultimate speed and capacity.',
-        price: 349.00,
-        stockQuantity: 25,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Portable+SSD+4TB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(1),
-        offers: ['5-Year Limited Warranty']
-    },
-    {
-        name: 'Smart Home Air Quality Monitor',
-        description: 'Track indoor air quality (VOC, PM2.5, CO2) and receive alerts on your smartphone.',
-        price: 119.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Air+Quality+Monitor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 20) + 5, // Can have 0 reviews
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1), // Can have 0 reviews
-        offers: ['Real-time Data']
-    },
-    {
-        name: 'USB-C to Micro USB Adapter',
-        description: 'Convert your USB-C cable to Micro USB. Useful for charging older Android devices.',
-        price: 7.00,
-        stockQuantity: 300,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Micro+USB',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 150) + 40,
-        reviews: generateRandomReviews(5),
-        offers: ['2-Pack']
-    },
-    {
-        name: 'Smart Home Pet Feeder',
-        description: 'Automate your pet\'s feeding schedule and dispense food remotely via smartphone app.',
-        price: 89.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Pet+Feeder',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Portion Control']
-    },
-    {
-        name: 'Gaming Headset Wired with RGB & USB',
-        description: 'Wired gaming headset with vibrant RGB lighting and a USB connection for PC/Console.',
-        price: 59.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Wired+RGB+USB+Headset',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(3),
-        offers: ['Detachable Microphone']
-    },
-    {
-        name: 'USB-C to DVI Adapter',
-        description: 'Connect your USB-C laptop to a DVI monitor or projector. Supports up to 1080p.',
-        price: 18.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+DVI',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['HD Resolution']
-    },
-    {
-        name: 'Smart Home Curtain Motor',
-        description: 'Automate your curtains or blinds with this smart motor. Control via app or voice.',
-        price: 149.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Curtain+Motor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 15) + 3,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Easy Installation']
-    },
-    {
-        name: 'Portable Document Scanner',
-        description: 'Scan documents on the go with this compact portable scanner. USB powered.',
+        name: 'Smart Display with Voice Assistant',
+        description: 'A hub for your smart home with a touch screen, speaker, and voice assistant. View calendars, photos, and control devices.',
         price: 99.00,
         stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Portable+Scanner',
-        additionalImages: [],
+        imageUrl: 'http://localhost:5000/uploads/91.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/fcf8e3/856404?text=Display+Home',
+            'https://placehold.co/400x300/fcf8e3/856404?text=Display+Video'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 25) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['High-Speed Scanning']
+        numReviews: Math.floor(Math.random() * 30) + 7,
+        reviews: generateRandomReviews(1),
+        offers: ['Built-in Camera for Video Calls']
     },
     {
-        name: 'USB-C to Ethernet Adapter + HDMI',
-        description: 'Get wired internet and an HDMI display connection from a single USB-C port.',
-        price: 39.00,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Ethernet+HDMI',
+        name: 'USB-C to HDMI/USB/PD Hub',
+        description: '3-in-1 USB-C hub with HDMI, USB 3.0, and a USB-C Power Delivery port. Essential for modern laptops.',
+        price: 29.99,
+        stockQuantity: 180,
+        imageUrl: 'http://localhost:5000/uploads/92.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Plug & Play']
+        numReviews: Math.floor(Math.random() * 100) + 25,
+        reviews: generateRandomReviews(3),
+        offers: ['Aluminum Case']
     },
     {
-        name: 'Smart Home Garage Door Sensor',
-        description: 'Monitor the open/closed status of your garage door and receive alerts.',
-        price: 29.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Garage+Sensor',
-        additionalImages: [],
+        name: 'Gaming Headset Stand with USB Hub',
+        description: 'Keep your headset and other peripherals organized. Features a stable stand and a 3-port USB hub for convenience.',
+        price: 39.99,
+        stockQuantity: 60,
+        imageUrl: 'http://localhost:5000/uploads/93.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/cce5ff/007bff?text=Stand+USB',
+            'https://placehold.co/400x300/cce5ff/007bff?text=Stand+Setup'
+        ],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Wireless Installation']
+        numReviews: Math.floor(Math.random() * 30) + 8,
+        reviews: generateRandomReviews(2),
+        offers: ['Sleek Design']
     },
     {
-        name: 'Gaming Headset Wired with Detachable Mic',
-        description: 'Versatile wired gaming headset with a high-quality detachable microphone for gaming and music.',
-        price: 55.00,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Detachable+Mic+Headset',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Comfortable Fit']
-    },
-    {
-        name: 'USB-C to Dual USB-A Hub',
-        description: 'Expand your USB-C port with two USB-A 3.0 ports for connecting peripherals.',
-        price: 12.00,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+Dual+USB-A',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 4),
-        offers: ['Ultra-Compact']
-    },
-    {
-        name: 'Smart Home Light Switch Wi-Fi',
-        description: 'Replace your existing light switch to control lights via app or voice. No hub required.',
-        price: 39.00,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Smart+Light+Switch',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Schedule Lights']
-    },
-    {
-        name: 'Portable SSD 500GB USB-C',
-        description: 'Fast and compact 500GB portable SSD with USB-C connectivity. Ideal for quick backups.',
-        price: 69.99,
-        stockQuantity: 100,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Portable+SSD+500GB+C',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 70) + 15,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Shock Resistant']
-    },
-    {
-        name: 'Smart Home Video Doorbell Pro',
-        description: 'Advanced video doorbell with 2K HDR video, person detection, and local storage option.',
-        price: 249.00,
-        stockQuantity: 25,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Video+Doorbell+Pro',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Two-Way Talk']
-    },
-    {
-        name: 'USB-C to Multi-Card Reader',
-        description: 'Read SD, MicroSD, CF, and MS cards with this versatile USB-C card reader.',
+        name: 'Smart Home Door/Window Sensor',
+        description: 'Get notifications when a door or window is opened or closed. Easy to install and integrates with smart home systems.',
         price: 19.99,
         stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Multi+Card+Reader',
+        imageUrl: 'http://localhost:5000/uploads/94.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 90) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['High-Speed Transfer']
+        numReviews: Math.floor(Math.random() * 80) + 20,
+        reviews: generateRandomReviews(3),
+        offers: ['Compact Size']
     },
     {
-        name: 'Smart Home Pet Camera',
-        description: 'Monitor your pets remotely with 1080p video, two-way audio, and treat dispensing.',
-        price: 129.00,
-        stockQuantity: 40,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Pet+Camera',
+        name: 'Portable Hard Drive 1TB',
+        description: 'Reliable and affordable 1TB portable hard drive for extra storage on your computer. Simple plug-and-play operation.',
+        price: 65.00,
+        stockQuantity: 100,
+        imageUrl: 'http://localhost:5000/uploads/95.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 25) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Night Vision']
+        numReviews: Math.floor(Math.random() * 70) + 15,
+        reviews: generateRandomReviews(2),
+        offers: ['Password Protection']
     },
     {
-        name: 'Gaming Keyboard Full Size RGB',
-        description: 'Full-size mechanical gaming keyboard with per-key RGB lighting and durable switches.',
-        price: 119.00,
-        stockQuantity: 60,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Full+Size+RGB+Keyboard',
+        name: 'Smart Power Strip Wi-Fi',
+        description: 'Control multiple outlets individually from your phone. Features surge protection and USB charging ports.',
+        price: 39.99,
+        stockQuantity: 80,
+        imageUrl: 'http://localhost:5000/uploads/96.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/f8d7da/dc3545?text=Power+Strip+Outlets',
+            'https://placehold.co/400x300/f8d7da/dc3545?text=Power+Strip+App'
+        ],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 45) + 10,
+        reviews: generateRandomReviews(2),
+        offers: ['Works with Alexa & Google']
+    },
+    {
+        name: 'Gaming Headset Stand RGB with Wireless Charging',
+        description: 'An all-in-one accessory for your desk. Features a headphone stand, customizable RGB lighting, and a fast wireless charging pad.',
+        price: 69.00,
+        stockQuantity: 35,
+        imageUrl: 'http://localhost:5000/uploads/97.jpeg',
+        additionalImages: [
+            'https://placehold.co/400x300/ffeeba/ffc107?text=Stand+Charging',
+            'https://placehold.co/400x300/ffeeba/ffc107?text=Stand+RGB'
+        ],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 20) + 5,
+        reviews: generateRandomReviews(1),
+        offers: ['Qi Charging Certified']
+    },
+    {
+        name: 'USB-C to Dual HDMI Adapter',
+        description: 'Connect two HDMI monitors to your USB-C laptop simultaneously for an extended desktop experience. Supports up to 4K.',
+        price: 49.99,
+        stockQuantity: 70,
+        imageUrl: 'http://localhost:5000/uploads/98.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Programmable Macros']
+        numReviews: Math.floor(Math.random() * 30) + 7,
+        reviews: generateRandomReviews(2),
+        offers: ['Multi-Stream Transport (MST) Compatible']
     },
     {
-        name: 'USB-C to Ethernet + USB-A Hub',
-        description: 'Compact adapter providing Gigabit Ethernet and three USB 3.0 ports via USB-C.',
+        name: 'Smart Home Water Leak Sensor',
+        description: 'Receive instant alerts on your phone when a water leak is detected. Battery-powered and easy to place anywhere.',
+        price: 29.99,
+        stockQuantity: 100,
+        imageUrl: 'http://localhost:5000/uploads/99.jpeg',
+        additionalImages: [],
+        averageRating: generateRandomRating(),
+        numReviews: Math.floor(Math.random() * 40) + 10,
+        reviews: generateRandomReviews(2),
+        offers: ['Loud Audible Alarm']
+    },
+    {
+        name: 'Portable Bluetooth Speaker Mini',
+        description: 'Compact and powerful mini Bluetooth speaker. Perfect for travel or a small room. Surprisingly rich bass.',
         price: 25.00,
-        stockQuantity: 180,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+Ethernet+USB+Hub',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 90) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Driver-Free']
-    },
-    {
-        name: 'Smart Home Water Leak Detector 3-Pack',
-        description: 'Protect multiple areas of your home with a 3-pack of wireless water leak sensors.',
-        price: 69.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Leak+Sensor+3Pack',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 30) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Battery Included']
-    },
-    {
-        name: 'Portable Bluetooth Speaker with Power Bank',
-        description: 'Powerful Bluetooth speaker that doubles as a power bank to charge your devices.',
-        price: 89.00,
-        stockQuantity: 50,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Speaker+PowerBank',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 40) + 8,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Rugged Design']
-    },
-    {
-        name: 'USB-C to HDMI Cable 6ft 4K',
-        description: 'Directly connect your USB-C device to an HDMI display with this 6ft 4K cable.',
-        price: 16.00,
         stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=USB-C+HDMI+Cable',
+        imageUrl: 'http://localhost:5000/uploads/100.jpeg',
         additionalImages: [],
         averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 4),
-        offers: ['Braided Cable']
-    },
-    {
-        name: 'Smart Home Water Leak Sensor Pro',
-        description: 'Advanced water leak sensor with temperature monitoring and extended battery life.',
-        price: 39.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Water+Leak+Sensor+Pro',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 50) + 10,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Long Range Wireless']
-    },
-    {
-        name: 'Gaming Mouse Wireless RGB',
-        description: 'High-performance wireless gaming mouse with vibrant RGB lighting and a precise optical sensor.',
-        price: 69.99,
-        stockQuantity: 80,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Wireless+RGB+Mouse',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 60) + 15,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Rechargeable Battery']
-    },
-    {
-        name: 'Portable SSD 1TB USB-A',
-        description: 'Fast and durable 1TB portable SSD with traditional USB-A connection for broad compatibility.',
-        price: 119.00,
-        stockQuantity: 90,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Portable+SSD+1TB+A',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 70) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Shock Resistant']
-    },
-    {
-        name: 'Smart Home Humidity Sensor',
-        description: 'Monitor indoor humidity levels and receive alerts. Integrates with smart home systems.',
-        price: 22.00,
-        stockQuantity: 150,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=Humidity+Sensor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['App Notifications']
-    },
-    {
-        name: 'USB-C to USB 3.0 Adapter (2-pack)',
-        description: 'Convert your USB-C port to a standard USB 3.0 port for connecting legacy devices. 2-pack.',
-        price: 11.99,
-        stockQuantity: 300,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=USB-C+USB3+2Pack',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 150) + 40,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 5),
-        offers: ['High-Speed Data']
-    },
-    {
-        name: 'Smart Home CO2 Monitor',
-        description: 'Monitor indoor CO2 levels for improved air quality and health. App alerts and data logging.',
-        price: 139.00,
-        stockQuantity: 20,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=CO2+Monitor',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 15) + 3,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Real-time Readings']
-    },
-    {
-        name: 'Gaming Keyboard RGB Mechanical',
-        description: 'Full-size mechanical gaming keyboard with clicky switches, vibrant RGB, and durable construction.',
-        price: 99.00,
-        stockQuantity: 70,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=RGB+Mechanical+Keyboard',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 60) + 10,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 2),
-        offers: ['Customizable Keycaps']
-    },
-    {
-        name: 'Portable SSD 250GB USB-C',
-        description: 'Entry-level portable SSD for fast and convenient data storage. USB-C connectivity.',
-        price: 49.99,
-        stockQuantity: 120,
-        imageUrl: 'https://placehold.co/400x300/f1faee/457b9d?text=Portable+SSD+250GB+C',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 80) + 20,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 3),
-        offers: ['Lightweight Design']
-    },
-    {
-        name: 'Smart Home Garage Door Camera',
-        description: 'Monitor your garage with a wide-angle camera. See who comes and goes, day or night.',
-        price: 119.00,
-        stockQuantity: 30,
-        imageUrl: 'https://placehold.co/400x300/e63946/f1faee?text=Garage+Camera',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 25) + 5,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 1),
-        offers: ['Motion Alerts']
-    },
-    {
-        name: 'USB-C to Gigabit Ethernet Adapter',
-        description: 'Add a high-speed wired network connection to your USB-C laptop or tablet.',
-        price: 19.99,
-        stockQuantity: 200,
-        imageUrl: 'https://placehold.co/400x300/a8dadc/1d3557?text=USB-C+Gigabit+Adapter',
-        additionalImages: [],
-        averageRating: generateRandomRating(),
-        numReviews: Math.random() < 0.5 ? 0 : Math.floor(Math.random() * 100) + 25,
-        reviews: generateRandomReviews(Math.random() < 0.5 ? 0 : 4),
-        offers: ['Driver-Free Installation']
+        numReviews: Math.floor(Math.random() * 110) + 30,
+        reviews: generateRandomReviews(4),
+        offers: ['Clip-On Design']
     }
 ];
-
 
 // Function to import data
 const importData = async () => {

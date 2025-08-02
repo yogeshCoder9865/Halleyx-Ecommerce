@@ -42,6 +42,26 @@ const CustomerOrdersPage = () => {
         setSelectedOrder(null);
     };
 
+    const handleCancelOrder = async () => {
+    if (!selectedOrder) return;
+
+    try {
+        const res = await authAxios.put(`/orders/${selectedOrder._id}/status`, {
+            status: 'Cancelled'
+        });
+
+        const updatedOrder = res.data;
+        // Update order in list
+        const updatedOrders = orders.map(order =>
+            order._id === updatedOrder._id ? updatedOrder : order
+        );
+        setOrders(updatedOrders);
+        setSelectedOrder(updatedOrder); // Update modal view too
+    } catch (err) {
+        console.error('Failed to cancel order:', err);
+        alert('Failed to cancel the order. Please try again.');
+    }
+};
     // Helper for Status Colors (re-used from CustomerDashboard)
     const getStatusColor = (status) => {
         switch (status) {
@@ -155,7 +175,21 @@ const CustomerOrdersPage = () => {
                             </div>
 
                             <div style={modalFooterStyle}>
+                              {(selectedOrder.status === 'Pending' || selectedOrder.status === 'Processing') && (
+                                    <button
+                                        onClick={handleCancelOrder}
+                                        style={{
+                                            ...closeModalButtonStyle,
+                                            backgroundColor: '#dc3545',
+                                            marginRight: '10px'
+                                        }}
+                                    >
+                                        Cancel Order
+                                    </button>
+                                )}
+
                                 <button onClick={closeOrderDetails} style={closeModalButtonStyle}>Close</button>
+
                             </div>
                         </div>
                     </div>
